@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>إدارة الحطاب مول</title>
+<title>إدارة المنتجات | قدري الفضالي جروب</title>
 <meta name="robots" content="noindex,nofollow" />
-<meta name="theme-color" content="#0b3b5c" />
+<meta name="theme-color" content="#15304E" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
 <style>
   :root{
     --ink:#0f172a; --muted:#64748b; --line:#e6e8ee; --bg:#f5f7fb; --card:#fff;
-    --brand:#0b3b5c; --brand2:#124e78; --accent:#f59e0b; --ok:#15803d; --err:#b42318;
+    --brand:#15304e; --brand2:#1d3e63; --blue:#16769e; --ok:#15803d; --err:#b42318;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0}
@@ -23,13 +23,18 @@
   }
   a{color:var(--brand)}
   header.top{
-    background:linear-gradient(160deg,var(--brand),var(--brand2)); color:#fff;
-    padding:16px 16px; display:flex; align-items:center; justify-content:space-between; gap:10px;
+    background:#fff; border-bottom:1px solid var(--line); box-shadow:0 2px 14px rgba(21,48,78,.07);
+    padding:11px 14px; display:flex; align-items:center; gap:10px;
   }
-  header.top h1{margin:0; font-size:17px; font-weight:900}
-  header.top .sub{font-size:11.5px; color:#cfe0ee; margin-top:2px}
+  header.top::before{content:""; position:absolute; inset-inline:0; top:0; height:3px;
+    background:linear-gradient(90deg,var(--brand),var(--blue))}
+  header.top{position:sticky; top:0; z-index:20}
+  .mk{height:38px; width:auto; flex:0 0 auto; display:block}
+  .ht{flex:1; min-width:0}
+  header.top h1{margin:0; font-size:15.5px; font-weight:900; color:var(--brand); line-height:1.25}
+  header.top .sub{font-size:11.5px; color:var(--muted); margin-top:1px}
   .visit{
-    background:rgba(255,255,255,.16); color:#fff; font-size:12px; font-weight:700;
+    background:#eef2f7; color:var(--brand); font-size:12px; font-weight:700;
     padding:8px 12px; border-radius:11px; white-space:nowrap;
   }
   main{max-width:640px; margin:0 auto; padding:14px}
@@ -95,9 +100,10 @@
 </head>
 <body>
   <header class="top">
-    <div>
-      <h1>إدارة الحطاب مول</h1>
-      <div class="sub">إضافة المنتجات والأسعار</div>
+    <img class="mk" src="logo-mark.svg" alt="KFG" width="34" height="38" />
+    <div class="ht">
+      <h1>إدارة المنتجات</h1>
+      <div class="sub">قدري الفضالي جروب</div>
     </div>
     <a class="visit" id="visitLink" href="index.html" target="_blank" rel="noopener">شوف الموقع</a>
   </header>
@@ -183,7 +189,7 @@
       <details class="card">
         <summary style="font-weight:900; font-size:15px; cursor:pointer">بيانات المحل (الاسم ورقم الواتساب)</summary>
         <label for="shopName">اسم المحل</label>
-        <input id="shopName" type="text" placeholder="الحطاب مول" />
+        <input id="shopName" type="text" placeholder="قدري الفضالي جروب" />
         <label for="shopPhone">رقم الواتساب للطلبات (بكود الدولة، مثال 201012345678)</label>
         <input id="shopPhone" class="ltr" type="tel" inputmode="tel" placeholder="201012345678" />
         <div style="height:12px"></div>
@@ -218,7 +224,7 @@
   var lockEl = $("lock"), setupEl = $("setup"), appEl = $("app"), toastEl = $("toast");
   var nameEl = $("pName"), priceEl = $("pPrice"), fileEl = $("pFile"), pickEl = $("pick");
   var listEl = $("list"), listCountEl = $("listCount"), listNoteEl = $("listNote");
-  var doc = { shop: { name: "الحطاب مول", tagline: "أدوات كهربائية وأدوات منزلية", phone: "" }, products: [] };
+  var doc = { shop: { name: "قدري الفضالي جروب", tagline: "أدوات كهربائية وأدوات منزلية", phone: "" }, products: [] };
   var busy = false, wrongTries = 0;
 
   if (CFG.repo) { $("repoNameStep").textContent = CFG.repo; }
@@ -679,7 +685,7 @@
     readDoc().then(function (r) {
       var d = r.doc;
       d.shop = d.shop || {};
-      d.shop.name = nm || "الحطاب مول";
+      d.shop.name = nm || "قدري الفضالي جروب";
       d.shop.phone = ph;
       if (!d.shop.tagline) d.shop.tagline = "أدوات كهربائية وأدوات منزلية";
       return writeDoc(d, "بيانات المحل").then(function () { doc = d; });
