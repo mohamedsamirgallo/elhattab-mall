@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>الحطاب مول | أدوات كهربائية وأدوات منزلية</title>
+<meta name="description" content="الحطاب مول — أدوات كهربائية وأدوات منزلية. شوف المنتجات والأسعار." />
+<meta name="theme-color" content="#0b3b5c" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0f172a; --muted:#64748b; --line:#e6e8ee; --bg:#f5f7fb; --card:#ffffff;
+    --brand:#0b3b5c; --brand2:#124e78; --accent:#f59e0b; --wa:#1faa59;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Cairo",-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;
+    background:var(--bg); color:var(--ink); -webkit-text-size-adjust:100%;
+    min-height:100vh; display:flex; flex-direction:column;
+  }
+  a{color:inherit;text-decoration:none}
+
+  header.top{
+    background:linear-gradient(160deg,var(--brand) 0%,var(--brand2) 100%);
+    color:#fff; padding:18px 16px 16px; position:sticky; top:0; z-index:10;
+    box-shadow:0 6px 18px rgba(11,59,92,.18);
+  }
+  .brand{display:flex; align-items:center; gap:12px}
+  .mark{
+    width:46px;height:46px;border-radius:14px;flex:0 0 auto;
+    background:var(--accent); color:#3b2503; font-weight:900; font-size:22px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .brand h1{margin:0; font-size:20px; font-weight:900; line-height:1.2}
+  .brand p{margin:2px 0 0; font-size:12.5px; color:#cfe0ee}
+
+  .search{margin-top:14px; position:relative}
+  .search input{
+    width:100%; padding:12px 40px 12px 14px; border-radius:14px; border:0;
+    font-family:inherit; font-size:15px; background:#fff; color:var(--ink);
+    box-shadow:0 2px 10px rgba(0,0,0,.12); outline:none;
+  }
+  .search svg{position:absolute; inset-inline-start:auto; inset-inline-end:12px; top:50%; transform:translateY(-50%); opacity:.45}
+
+  main{flex:1; padding:16px 14px 28px; max-width:1100px; width:100%; margin:0 auto}
+  .meta{display:flex; align-items:center; justify-content:space-between; margin:2px 2px 12px; font-size:13px; color:var(--muted)}
+
+  .grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px}
+  @media (min-width:560px){ .grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px} }
+  @media (min-width:820px){ .grid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:16px; overflow:hidden;
+    display:flex; flex-direction:column; box-shadow:0 1px 2px rgba(15,23,42,.04);
+  }
+  .thumb{
+    position:relative; aspect-ratio:1/1; background:#eef1f6;
+    display:flex; align-items:center; justify-content:center; overflow:hidden;
+  }
+  .thumb img{width:100%; height:100%; object-fit:cover; display:block}
+  .thumb .ph{width:56%; height:56%; opacity:.35}
+  .chip{
+    position:absolute; top:8px; inset-inline-end:8px; background:rgba(15,23,42,.78); color:#fff;
+    font-size:10.5px; padding:3px 8px; border-radius:999px; font-weight:600;
+  }
+  .body{padding:10px 10px 12px; display:flex; flex-direction:column; gap:8px; flex:1}
+  .name{margin:0; font-size:14px; font-weight:700; line-height:1.45; min-height:2.9em}
+  .row{margin-top:auto; display:flex; align-items:center; justify-content:space-between; gap:8px}
+  .price{font-weight:900; font-size:15.5px; color:var(--brand)}
+  .wa{
+    background:var(--wa); color:#fff; font-size:12px; font-weight:700;
+    padding:7px 12px; border-radius:11px; white-space:nowrap;
+  }
+  .wa:active{transform:scale(.97)}
+
+  .state{padding:40px 16px; text-align:center; color:var(--muted); font-size:14.5px; line-height:1.8}
+  .state.err{color:#b42318}
+  .spinner{
+    width:26px;height:26px;margin:0 auto 14px;border-radius:50%;
+    border:3px solid #dbe2ec; border-top-color:var(--brand); animation:spin .8s linear infinite;
+  }
+  @keyframes spin{to{transform:rotate(360deg)}}
+
+  footer{
+    border-top:1px solid var(--line); background:#fff; padding:16px 16px 22px;
+    text-align:center; font-size:12.5px; color:var(--muted); line-height:1.9;
+  }
+  footer strong{color:var(--ink); font-size:13.5px}
+  .foot-wa{display:inline-block; margin-top:8px; color:var(--wa); font-weight:700}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+</style>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">ح</div>
+      <div>
+        <h1 id="shopName">الحطاب مول</h1>
+        <p id="shopTag">أدوات كهربائية وأدوات منزلية</p>
+      </div>
+    </div>
+    <div class="search">
+      <label class="sr" for="q">ابحث عن منتج</label>
+      <input id="q" type="search" inputmode="search" placeholder="دوّر على منتج…" autocomplete="off" />
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path>
+      </svg>
+    </div>
+  </header>
+
+  <main>
+    <div class="meta">
+      <span id="count"></span>
+      <span id="hint"></span>
+    </div>
+    <div id="state" class="state">
+      <div class="spinner" aria-hidden="true"></div>
+      جاري تحميل المنتجات…
+    </div>
+    <section id="grid" class="grid" hidden aria-live="polite"></section>
+  </main>
+
+  <footer>
+    <strong id="footName">الحطاب مول</strong><br />
+    <span id="footTag">أدوات كهربائية وأدوات منزلية</span>
+    <div id="footWaWrap" hidden>
+      <a class="foot-wa" id="footWa" href="#">اطلب على واتساب</a>
+    </div>
+  </footer>
+
+<script src="config.js"></script>
+<script>
+(function () {
+  "use strict";
+  var shop = { name: "الحطاب مول", tagline: "أدوات كهربائية وأدوات منزلية", phone: "" };
+  var products = [];
+  var grid = document.getElementById("grid");
+  var stateEl = document.getElementById("state");
+  var q = document.getElementById("q");
+  var countEl = document.getElementById("count");
+  var hintEl = document.getElementById("hint");
+
+  var PLACEHOLDER =
+    '<svg class="ph" viewBox="0 0 24 24" fill="none" stroke="#0f172a" stroke-width="1.4" aria-hidden="true">' +
+    '<rect x="3" y="4" width="18" height="16" rx="2.5"></rect>' +
+    '<circle cx="9" cy="9.5" r="1.6"></circle>' +
+    '<path d="M4.5 17.5l4.6-4.3 3.1 2.9 3.2-3.4 4.1 4.3"></path></svg>';
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function norm(s) {
+    return String(s || "").toLowerCase()
+      .replace(/[\u064B-\u0652\u0670\u0640]/g, "")
+      .replace(/[أإآٱ]/g, "ا").replace(/ى/g, "ي").replace(/ة/g, "ه")
+      .replace(/\s+/g, " ").trim();
+  }
+
+  function money(v) {
+    var n = Number(v);
+    if (!isFinite(n) || n <= 0) return "";
+    return n.toLocaleString("en-US", { maximumFractionDigits: 2 }) + " ج.م";
+  }
+
+  function waHref(text) {
+    var num = String(shop.phone || "").replace(/[^\d]/g, "");
+    if (!num) return "";
+    return "https://wa.me/" + num + "?text=" + encodeURIComponent(text);
+  }
+
+  function applyShop() {
+    document.getElementById("shopName").textContent = shop.name || "الحطاب مول";
+    document.getElementById("shopTag").textContent = shop.tagline || "أدوات كهربائية وأدوات منزلية";
+    document.getElementById("footName").textContent = shop.name || "الحطاب مول";
+    document.getElementById("footTag").textContent = shop.tagline || "";
+    document.title = (shop.name || "الحطاب مول") + " | " + (shop.tagline || "أدوات كهربائية وأدوات منزلية");
+    var link = waHref("السلام عليكم، عايز أستفسر عن منتج من " + (shop.name || "الحطاب مول"));
+    if (link) {
+      document.getElementById("footWa").href = link;
+      document.getElementById("footWaWrap").hidden = false;
+    } else {
+      document.getElementById("footWaWrap").hidden = true;
+    }
+  }
+
+  function card(p) {
+    var img = p.image
+      ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" loading="lazy" decoding="async" />'
+      : PLACEHOLDER;
+    var wa = waHref("السلام عليكم، عايز أطلب: " + p.name + " — " + (shop.name || "الحطاب مول"));
+    return (
+      '<article class="card">' +
+        '<div class="thumb">' + img + (p.sample ? '<span class="chip">نموذج</span>' : "") + "</div>" +
+        '<div class="body">' +
+          '<h3 class="name">' + esc(p.name) + "</h3>" +
+          '<div class="row">' +
+            '<span class="price">' + esc(money(p.price)) + "</span>" +
+            (wa ? '<a class="wa" href="' + esc(wa) + '" target="_blank" rel="noopener">اطلب</a>' : "") +
+          "</div>" +
+        "</div>" +
+      "</article>"
+    );
+  }
+
+  function render() {
+    var term = norm(q.value);
+    var list = term
+      ? products.filter(function (p) { return norm(p.name).indexOf(term) !== -1; })
+      : products;
+
+    if (!products.length) {
+      grid.hidden = true;
+      stateEl.hidden = false;
+      stateEl.className = "state";
+      stateEl.innerHTML = "لسه مفيش منتجات.<br />أول ما تنزل منتجات هتلاقيها هنا.";
+      countEl.textContent = "";
+      hintEl.textContent = "";
+      return;
+    }
+
+    stateEl.hidden = true;
+    grid.hidden = false;
+    grid.innerHTML = list.map(card).join("");
+    countEl.textContent = list.length + " منتج";
+    hintEl.textContent = term ? "نتيجة البحث" : "";
+
+    if (!list.length) {
+      grid.innerHTML = '<div class="state" style="grid-column:1/-1">مفيش منتج بالاسم ده.</div>';
+    }
+  }
+
+  q.addEventListener("input", render);
+
+  fetch("products.json?t=" + Date.now(), { cache: "no-store" })
+    .then(function (r) {
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return r.json();
+    })
+    .then(function (data) {
+      if (data && data.shop) {
+        if (data.shop.name) shop.name = data.shop.name;
+        if (data.shop.tagline) shop.tagline = data.shop.tagline;
+        shop.phone = data.shop.phone || "";
+      }
+      products = data && Array.isArray(data.products) ? data.products : [];
+      applyShop();
+      render();
+    })
+    .catch(function () {
+      stateEl.hidden = false;
+      stateEl.className = "state err";
+      stateEl.innerHTML = "مش قادر أحمّل المنتجات دلوقتي.<br />جرّب تحدّث الصفحة.";
+    });
+})();
+</script>
+</body>
+</html>
