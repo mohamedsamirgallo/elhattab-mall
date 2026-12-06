@@ -1,0 +1,41 @@
+{
+  "shop": {
+    "name": "الحطاب مول",
+    "tagline": "أدوات كهربائية وأدوات منزلية",
+    "phone": ""
+  },
+  "products": [
+    {
+      "id": "sample-1",
+      "name": "شنيور كهربائي ٨٠٠ وات",
+      "price": 1250,
+      "image": "",
+      "sample": true,
+      "createdAt": "2026-12-06T21:00:00.000Z"
+    },
+    {
+      "id": "sample-2",
+      "name": "طقم مفكات ٦ قطع",
+      "price": 180,
+      "image": "",
+      "sample": true,
+      "createdAt": "2026-12-06T21:00:00.000Z"
+    },
+    {
+      "id": "sample-3",
+      "name": "كاتيل كهربائي ١.٧ لتر",
+      "price": 420,
+      "image": "",
+      "sample": true,
+      "createdAt": "2026-12-06T21:00:00.000Z"
+    },
+    {
+      "id": "sample-4",
+      "name": "وصلة كهرباء ٥ متر",
+      "price": 95,
+      "image": "",
+      "sample": true,
+      "createdAt": "2026-12-06T21:00:00.000Z"
+    }
+  ]
+}
